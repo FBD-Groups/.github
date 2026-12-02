@@ -2,6 +2,36 @@ name: "🐞 Bug / 問題"
 description: "Something is broken / 功能錯誤或資料不正確"
 labels: ["bug"]
 body:
+  - type: dropdown
+    id: side
+    attributes:
+      label: "Side / 端"
+      options:
+        - "Admin"
+        - "Client"
+        - "Both"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: "Module / 模組"
+      options:
+        - "Inbound"
+        - "Outbound"
+        - "Inventory"
+        - "Returns"
+        - "Billing"
+        - "Shipping"
+        - "Products"
+        - "Account"
+        - "API & Integrations"
+        - "Reports & Export"
+        - "Settings & Permissions"
+        - "Other"
+    validations:
+      required: true
   - type: textarea
     id: whats-wrong
     attributes:

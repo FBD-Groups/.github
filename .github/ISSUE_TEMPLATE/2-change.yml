@@ -2,6 +2,36 @@ name: "✨ Change request / 需求變更"
 description: "Something new or different / 新功能或調整功能"
 labels: ["change"]
 body:
+  - type: dropdown
+    id: side
+    attributes:
+      label: "Side / 端"
+      options:
+        - "Admin"
+        - "Client"
+        - "Both"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: module
+    attributes:
+      label: "Module / 模組"
+      options:
+        - "Inbound"
+        - "Outbound"
+        - "Inventory"
+        - "Returns"
+        - "Billing"
+        - "Shipping"
+        - "Products"
+        - "Account"
+        - "API & Integrations"
+        - "Reports & Export"
+        - "Settings & Permissions"
+        - "Other"
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:
