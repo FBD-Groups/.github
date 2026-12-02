@@ -1,11 +1,11 @@
-name: "✨ Change request / 需求變更"
-description: "Something new or different / 新功能或調整功能"
+name: "✨ Change request"
+description: "Something new or different"
 labels: ["change"]
 body:
   - type: dropdown
-    id: side
+    id: portal
     attributes:
-      label: "Side / 端"
+      label: "Portal"
       options:
         - "Admin"
         - "Client"
@@ -16,7 +16,7 @@ body:
   - type: dropdown
     id: module
     attributes:
-      label: "Module / 模組"
+      label: "Module"
       options:
         - "Inbound"
         - "Outbound"
@@ -32,11 +32,12 @@ body:
         - "Other"
     validations:
       required: true
+
   - type: textarea
     id: problem
     attributes:
-      label: "Problem / 目前問題"
-      description: "What's wrong or hard today, and for whom / 現在哪裡不方便、影響誰"
+      label: "Problem"
+      description: "What's wrong or hard today, and for whom"
       placeholder: "Fee details show only one total; Finance can't check each fee"
     validations:
       required: true
@@ -44,8 +45,8 @@ body:
   - type: textarea
     id: change
     attributes:
-      label: "Change / 需求內容"
-      description: "What it should do / 希望怎麼改"
+      label: "Change"
+      description: "What it should do"
       placeholder: "Show each fee per order: type, quantity, rate, amount"
     validations:
       required: true
@@ -53,8 +54,8 @@ body:
   - type: textarea
     id: done-when
     attributes:
-      label: "Done when / 驗收標準"
-      description: "What the tester checks / 測試時要確認什麼"
+      label: "Done when"
+      description: "What the tester checks"
       placeholder: "Fee lines add up to the order total; export has the same lines"
     validations:
       required: true
@@ -62,25 +63,25 @@ body:
   - type: dropdown
     id: security
     attributes:
-      label: "Security-sensitive? / 涉及安全？"
-      description: "Login, customer data, file upload, payments or an external API / 登入、客戶資料、檔案上傳、付款或外部接口"
+      label: "Security-sensitive?"
+      description: "Login, customer data, file upload, payments or an external API"
       options:
-        - "No / 否"
-        - "Yes / 是"
+        - "No"
+        - "Yes"
     validations:
       required: true
 
   - type: input
     id: security-note
     attributes:
-      label: "Security note / 安全說明 (if Yes / 若為是)"
-      placeholder: "Customers see only their own fees; only Finance can edit"
+      label: "Security note (if Yes)"
+      placeholder: "Customers must only see their own fees"
 
   - type: dropdown
     id: severity
     attributes:
-      label: "Severity / 嚴重程度 (optional / 選填)"
+      label: "Severity (optional)"
       options:
-        - "High 高 — work stopped or money/shipping wrong / 無法作業或金額、出貨錯誤"
-        - "Medium 中 — has a workaround / 有替代方法"
-        - "Low 低 — minor / 小問題"
+        - "High: work stopped, or money or shipping is wrong"
+        - "Medium: has a workaround"
+        - "Low: minor"

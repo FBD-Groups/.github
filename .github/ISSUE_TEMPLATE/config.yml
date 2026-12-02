@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: "📘 FBD IT Confluence / 文件"
+  - name: "📘 FBD IT Confluence"
     url: https://fbdgroups.atlassian.net/wiki/spaces/FID
-    about: "Specs, work logs and how-to guides / 規格、工作日誌與操作說明"
+    about: "Specs, work logs and how-to guides"
