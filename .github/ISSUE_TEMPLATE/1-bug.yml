@@ -1,6 +1,5 @@
 name: "🐞 Bug / 問題"
 description: "Something is broken / 功能錯誤或資料不正確"
-title: "[Module 模組] "
 labels: ["bug"]
 body:
   - type: textarea

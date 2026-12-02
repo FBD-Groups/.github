@@ -1,6 +1,5 @@
 name: "✨ Change request / 需求變更"
 description: "Something new or different / 新功能或調整功能"
-title: "[Module 模組] "
 labels: ["change"]
 body:
   - type: textarea
