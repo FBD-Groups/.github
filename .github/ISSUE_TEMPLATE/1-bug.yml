@@ -1,6 +1,6 @@
 name: "🐞 Bug"
 description: "Something is broken"
-labels: ["bug"]
+type: Bug
 body:
   - type: dropdown
     id: portal

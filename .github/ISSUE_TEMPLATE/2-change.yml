@@ -1,6 +1,6 @@
 name: "✨ Change request"
 description: "Something new or different"
-labels: ["change"]
+type: Feature
 body:
   - type: dropdown
     id: portal
