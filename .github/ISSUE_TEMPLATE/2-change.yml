@@ -90,7 +90,7 @@ body:
     id: estimate
     attributes:
       label: "Engineering estimate (hours)"
-      description: "Hands-on hours to build and test. Used for cost. The developer fills this in if the reporter doesn't know."
+      description: "Hours to build and test, with AI help (the standard way we build). Used for cost. The developer fills this in if the reporter doesn't know."
       placeholder: "e.g. 4"
     validations:
       required: false
